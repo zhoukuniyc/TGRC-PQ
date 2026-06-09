@@ -1,0 +1,53 @@
+{
+  "output_dir": "runs/locked_main_table/qualitative_rank_evidence/coco_pq_M4_Ks256_seed1_test",
+  "checkpoint": "runs/locked_main_table/calibrated/pq/seed_1/coco_pq_M4_Ks256/checkpoints/coco-M4-K256-decoder-calibrator-best.pth",
+  "task": "coco",
+  "split": "test",
+  "baseline_type": "pq",
+  "M": 4,
+  "Ks": 256,
+  "seed": 1,
+  "topk": 5,
+  "num_examples_requested": 8,
+  "num_t2i_examples_selected": 8,
+  "num_i2t_examples_selected": 8,
+  "selection_rule": {
+    "calibrated_rank_t2i_lte": 5,
+    "baseline_rank_t2i_gt": 10,
+    "calibrated_rank_i2t_lte": 5,
+    "baseline_rank_i2t_gt": 10
+  },
+  "rank_summary": {
+    "rows_t2i": 6091,
+    "baseline_r1_t2i": 26.38318831062223,
+    "baseline_r5_t2i": 55.7051387292727,
+    "baseline_r10_t2i": 70.43178460022985,
+    "calibrated_r1_t2i": 31.357740929239863,
+    "calibrated_r5_t2i": 63.043835166639305,
+    "calibrated_r10_t2i": 76.62124445903792,
+    "rows_i2t": 5000,
+    "baseline_r1_i2t": 25.24,
+    "baseline_r5_i2t": 53.18,
+    "baseline_r10_i2t": 67.12,
+    "calibrated_r1_i2t": 30.52,
+    "calibrated_r5_i2t": 61.58,
+    "calibrated_r10_i2t": 74.06
+  },
+  "image_resolver_status": "ready",
+  "index_path": "/home/ubuntu/WorkAI/beit3/datas/ln_Index/coco/coco_retrieval.test.jsonl",
+  "ann_root": "/home/ubuntu/WorkAI/Datasets/LocalizedNarratives/annotations",
+  "img_root": "/home/ubuntu/WorkAI/Datasets/LocalizedNarratives/images",
+  "copied_images": true,
+  "files": {
+    "full_csv": "runs/locked_main_table/qualitative_rank_evidence/coco_pq_M4_Ks256_seed1_test/t2i_full_ranks.csv",
+    "selected_csv": "runs/locked_main_table/qualitative_rank_evidence/coco_pq_M4_Ks256_seed1_test/t2i_selected_examples.csv",
+    "selected_json": "runs/locked_main_table/qualitative_rank_evidence/coco_pq_M4_Ks256_seed1_test/t2i_selected_examples.json",
+    "markdown": "runs/locked_main_table/qualitative_rank_evidence/coco_pq_M4_Ks256_seed1_test/t2i_examples.md",
+    "contact_sheet": "runs/locked_main_table/qualitative_rank_evidence/coco_pq_M4_Ks256_seed1_test/t2i_contact_sheet.jpg",
+    "i2t_full_csv": "runs/locked_main_table/qualitative_rank_evidence/coco_pq_M4_Ks256_seed1_test/i2t_full_ranks.csv",
+    "i2t_selected_csv": "runs/locked_main_table/qualitative_rank_evidence/coco_pq_M4_Ks256_seed1_test/i2t_selected_examples.csv",
+    "i2t_selected_json": "runs/locked_main_table/qualitative_rank_evidence/coco_pq_M4_Ks256_seed1_test/i2t_selected_examples.json",
+    "i2t_markdown": "runs/locked_main_table/qualitative_rank_evidence/coco_pq_M4_Ks256_seed1_test/i2t_examples.md",
+    "i2t_contact_sheet": "runs/locked_main_table/qualitative_rank_evidence/coco_pq_M4_Ks256_seed1_test/i2t_contact_sheet.jpg"
+  }
+}

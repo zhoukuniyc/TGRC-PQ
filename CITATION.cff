@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, dataset, or artifact bundle, please cite the TGRC-PQ paper."
+title: "Attention-Guided Product Quantization for Efficient Cross-Modal Retrieval"
+authors:
+  - family-names: Zhou
+    given-names: Kun
+  - family-names: Hassan
+    given-names: Fadratul Hafinaz
+  - family-names: Gan
+    given-names: Keng Hoon
+doi: "10.2139/ssrn.6022619"
+url: "https://ssrn.com/abstract=6022619"

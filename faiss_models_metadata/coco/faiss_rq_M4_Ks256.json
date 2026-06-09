@@ -1,0 +1,13 @@
+{
+  "method": "RQ(Faiss)",
+  "index_type": "rq",
+  "task": "coco",
+  "M": 4,
+  "Ks": 256,
+  "dim": 64,
+  "nbits": 8,
+  "image_index_path": "faiss_models/coco/faiss_rq_image_M4_Ks256.index",
+  "text_index_path": "faiss_models/coco/faiss_rq_text_M4_Ks256.index",
+  "pt_path": null,
+  "pq_init_path": null
+}

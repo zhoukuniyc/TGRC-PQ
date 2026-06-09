@@ -1,0 +1,13 @@
+{
+  "method": "OPQ(Faiss)",
+  "index_type": "opq",
+  "task": "open",
+  "M": 2,
+  "Ks": 256,
+  "dim": 64,
+  "nbits": 8,
+  "image_index_path": "faiss_models/open/faiss_opq_image_M2_Ks256.index",
+  "text_index_path": "faiss_models/open/faiss_opq_text_M2_Ks256.index",
+  "pt_path": null,
+  "pq_init_path": null
+}

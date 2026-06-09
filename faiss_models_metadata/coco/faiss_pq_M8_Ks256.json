@@ -1,0 +1,11 @@
+{
+  "task": "coco",
+  "M": 8,
+  "Ks": 256,
+  "dim": 64,
+  "nbits": 8,
+  "image_index_path": "faiss_models/coco/faiss_pq_image_M8_Ks256.index",
+  "text_index_path": "faiss_models/coco/faiss_pq_text_M8_Ks256.index",
+  "pt_path": "faiss_models/coco/faiss_pq_M8_Ks256.pt",
+  "pq_init_path": "faiss_models/coco/pq_M8_Ks256.pt"
+}

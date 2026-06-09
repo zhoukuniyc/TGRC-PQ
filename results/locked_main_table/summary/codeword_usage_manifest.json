@@ -1,0 +1,26 @@
+{
+  "output_dir": "runs/locked_main_table/summary",
+  "detailed_rows": 252,
+  "summary_rows": 81,
+  "skipped": [],
+  "tasks": [
+    "f30k",
+    "coco",
+    "open"
+  ],
+  "baseline_types": [
+    "pq",
+    "opq",
+    "rq"
+  ],
+  "ms": [
+    2,
+    4,
+    8
+  ],
+  "Ks": 256,
+  "splits": [
+    "test"
+  ],
+  "faiss_available": true
+}

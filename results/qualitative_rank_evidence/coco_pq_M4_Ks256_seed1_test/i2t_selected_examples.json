@@ -1,0 +1,914 @@
+[
+  {
+    "task": "coco",
+    "split": "test",
+    "baseline_type": "pq",
+    "M": 4,
+    "Ks": 256,
+    "bits": 32,
+    "seed": 1,
+    "query_idx": 2591,
+    "record_idx": 4505,
+    "internal_image_id": "51943",
+    "representative_caption": "In this image I can see the leg of a person and a cloth on it. I can see this image is in white colour. Here I can see something is written.",
+    "baseline_rank_i2t": 56,
+    "calibrated_rank_i2t": 1,
+    "rank_improvement": 55,
+    "baseline_hit1": 0,
+    "baseline_hit5": 0,
+    "baseline_hit10": 0,
+    "calibrated_hit1": 1,
+    "calibrated_hit5": 1,
+    "calibrated_hit10": 1,
+    "example_id": 1,
+    "query_image": {
+      "internal_image_id": "51943",
+      "real_dataset_id": "mscoco_train2017",
+      "real_image_id": "563175",
+      "image_path": "/home/ubuntu/WorkAI/Datasets/LocalizedNarratives/images/coco-images/563175.jpg",
+      "image_exists": true,
+      "annotation_file": "coco_train_localized_narratives-00000-of-00004.json",
+      "annotation_offset": "903405939",
+      "resolution_status": "resolved"
+    },
+    "baseline_topk_captions": [
+      {
+        "rank": 1,
+        "record_idx": 2139,
+        "internal_image_id": "34921",
+        "caption": "In the center of the image there is a toilet. In the background there is a wall.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 2,
+        "record_idx": 2736,
+        "internal_image_id": "50032",
+        "caption": "In this image there is one toilet, and on the top there is a wall and one tap is there.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 3,
+        "record_idx": 2738,
+        "internal_image_id": "50032",
+        "caption": "This image consist of a toilet. It is clicked in a washroom. To the right, there is a wall. At the bottom, there are tiles. In the front, there is a tap.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 4,
+        "record_idx": 4805,
+        "internal_image_id": "61016",
+        "caption": "Here in this picture we can see a western toilet and above it we can see the flush button present.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 5,
+        "record_idx": 2618,
+        "internal_image_id": "61129",
+        "caption": "In the picture there is room in which there is toilet near to it,there is a hanger on the wall,there is a tissue paper.",
+        "is_ground_truth": false
+      }
+    ],
+    "calibrated_topk_captions": [
+      {
+        "rank": 1,
+        "record_idx": 4505,
+        "internal_image_id": "51943",
+        "caption": "In this image I can see the leg of a person and a cloth on it. I can see this image is in white colour. Here I can see something is written.",
+        "is_ground_truth": true
+      },
+      {
+        "rank": 2,
+        "record_idx": 1960,
+        "internal_image_id": "42919",
+        "caption": "In the image we can see a western toilet, hand shower, door, water mark and a wall.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 3,
+        "record_idx": 4815,
+        "internal_image_id": "61773",
+        "caption": "In this image i can see a western toilet,shower,toilet paper,hand wash and a glass door.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 4,
+        "record_idx": 4814,
+        "internal_image_id": "61773",
+        "caption": "In this image i can see a western toilet which is white in color and a shower and a toilet paper and there is a glass door beside it.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 5,
+        "record_idx": 2878,
+        "internal_image_id": "97234",
+        "caption": "This picture is clicked inside. On the left corner we can see the hand of a person, holding a white color object. In the background we can see the refrigerator and some items are placed on the top of the refrigerator and we can see the wall and a curtain.",
+        "is_ground_truth": false
+      }
+    ],
+    "baseline_top1_is_ground_truth": false,
+    "calibrated_top1_is_ground_truth": true,
+    "query_image_path": "/home/ubuntu/WorkAI/Datasets/LocalizedNarratives/images/coco-images/563175.jpg",
+    "query_image_exists": true,
+    "baseline_top1_caption": "In the center of the image there is a toilet. In the background there is a wall.",
+    "calibrated_top1_caption": "In this image I can see the leg of a person and a cloth on it. I can see this image is in white colour. Here I can see something is written.",
+    "copied_query_image": "runs/locked_main_table/qualitative_rank_evidence/coco_pq_M4_Ks256_seed1_test/images/i2t_ex01_query.jpg"
+  },
+  {
+    "task": "coco",
+    "split": "test",
+    "baseline_type": "pq",
+    "M": 4,
+    "Ks": 256,
+    "bits": 32,
+    "seed": 1,
+    "query_idx": 2636,
+    "record_idx": 4592,
+    "internal_image_id": "53251",
+    "representative_caption": "This image is taken outdoors. In the background there is the sea. On the left side of the image a man is surfing in the sea with a surfing board. At the left bottom of the image there is a text.",
+    "baseline_rank_i2t": 29,
+    "calibrated_rank_i2t": 1,
+    "rank_improvement": 28,
+    "baseline_hit1": 0,
+    "baseline_hit5": 0,
+    "baseline_hit10": 0,
+    "calibrated_hit1": 1,
+    "calibrated_hit5": 1,
+    "calibrated_hit10": 1,
+    "example_id": 2,
+    "query_image": {
+      "internal_image_id": "53251",
+      "real_dataset_id": "mscoco_train2017",
+      "real_image_id": "49688",
+      "image_path": "/home/ubuntu/WorkAI/Datasets/LocalizedNarratives/images/coco-images/49688.jpg",
+      "image_exists": true,
+      "annotation_file": "coco_train_localized_narratives-00000-of-00004.json",
+      "annotation_offset": "966402037",
+      "resolution_status": "resolved"
+    },
+    "baseline_topk_captions": [
+      {
+        "rank": 1,
+        "record_idx": 3004,
+        "internal_image_id": "61935",
+        "caption": "There is a person in black color t-shirt on the surfboard which is moving on the tide of the sea. In the background, there is a sand.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 2,
+        "record_idx": 4293,
+        "internal_image_id": "13069",
+        "caption": "Man in the middle of the picture wearing black dress is standing on diving board and he is diving in water. On background, we see water. It may be a lake or a river.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 3,
+        "record_idx": 5069,
+        "internal_image_id": "86697",
+        "caption": "In this image we can see there is a person with black costume is surfing on surf boat on sea.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 4,
+        "record_idx": 4290,
+        "internal_image_id": "13069",
+        "caption": "This image is clicked in water. There is a person who is surfing in water. The surfing board is in white color. The man is wearing black color dress.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 5,
+        "record_idx": 5354,
+        "internal_image_id": "3830",
+        "caption": "In this image I can see a person surfing in water and the surfboard is in white color and the person is wearing black dress.",
+        "is_ground_truth": false
+      }
+    ],
+    "calibrated_topk_captions": [
+      {
+        "rank": 1,
+        "record_idx": 4592,
+        "internal_image_id": "53251",
+        "caption": "This image is taken outdoors. In the background there is the sea. On the left side of the image a man is surfing in the sea with a surfing board. At the left bottom of the image there is a text.",
+        "is_ground_truth": true
+      },
+      {
+        "rank": 2,
+        "record_idx": 277,
+        "internal_image_id": "112897",
+        "caption": "In this image, on the left there is a man he wears t shirt, trouser, he is holding stick, he is surfing with surfing board. In the background there is water and waves.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 3,
+        "record_idx": 5069,
+        "internal_image_id": "86697",
+        "caption": "In this image we can see there is a person with black costume is surfing on surf boat on sea.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 4,
+        "record_idx": 3007,
+        "internal_image_id": "61935",
+        "caption": "In this image i can see a person wearing black color dress surfing and there is a water.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 5,
+        "record_idx": 5950,
+        "internal_image_id": "77807",
+        "caption": "This picture is clicked outside the city. In the center there is a person wearing black color t-shirt and surfing on a surfboard. On the left we can see the ripples in the water body.",
+        "is_ground_truth": false
+      }
+    ],
+    "baseline_top1_is_ground_truth": false,
+    "calibrated_top1_is_ground_truth": true,
+    "query_image_path": "/home/ubuntu/WorkAI/Datasets/LocalizedNarratives/images/coco-images/49688.jpg",
+    "query_image_exists": true,
+    "baseline_top1_caption": "There is a person in black color t-shirt on the surfboard which is moving on the tide of the sea. In the background, there is a sand.",
+    "calibrated_top1_caption": "This image is taken outdoors. In the background there is the sea. On the left side of the image a man is surfing in the sea with a surfing board. At the left bottom of the image there is a text.",
+    "copied_query_image": "runs/locked_main_table/qualitative_rank_evidence/coco_pq_M4_Ks256_seed1_test/images/i2t_ex02_query.jpg"
+  },
+  {
+    "task": "coco",
+    "split": "test",
+    "baseline_type": "pq",
+    "M": 4,
+    "Ks": 256,
+    "bits": 32,
+    "seed": 1,
+    "query_idx": 1347,
+    "record_idx": 1988,
+    "internal_image_id": "21000",
+    "representative_caption": "In this image we can see two giraffes standing on the surface of the grass. In the background there is a sky.",
+    "baseline_rank_i2t": 25,
+    "calibrated_rank_i2t": 1,
+    "rank_improvement": 24,
+    "baseline_hit1": 0,
+    "baseline_hit5": 0,
+    "baseline_hit10": 0,
+    "calibrated_hit1": 1,
+    "calibrated_hit5": 1,
+    "calibrated_hit10": 1,
+    "example_id": 3,
+    "query_image": {
+      "internal_image_id": "21000",
+      "real_dataset_id": "mscoco_train2017",
+      "real_image_id": "52155",
+      "image_path": "/home/ubuntu/WorkAI/Datasets/LocalizedNarratives/images/coco-images/52155.jpg",
+      "image_exists": true,
+      "annotation_file": "coco_train_localized_narratives-00002-of-00004.json",
+      "annotation_offset": "891472572",
+      "resolution_status": "resolved"
+    },
+    "baseline_topk_captions": [
+      {
+        "rank": 1,
+        "record_idx": 4829,
+        "internal_image_id": "75722",
+        "caption": "In this image I can see three giraffes standing on the grass. And these are having the brown and black color spots. In the back ground I can see many trees and also the sky.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 2,
+        "record_idx": 3377,
+        "internal_image_id": "5730",
+        "caption": "On the right there are two giraffes. In the background there are trees,plants,road and this is sky.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 3,
+        "record_idx": 531,
+        "internal_image_id": "7157",
+        "caption": "Here we can see a couple of giraffes standing in a field and we can see plants and trees all over there and we can see grass in the ground present.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 4,
+        "record_idx": 3588,
+        "internal_image_id": "72500",
+        "caption": "Here in this picture we can see a couple of giraffes and a deer represent in a grass field and we can see plants and trees present all over there.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 5,
+        "record_idx": 3520,
+        "internal_image_id": "99881",
+        "caption": "In this picture we observe two giraffes walking around the forest and there are trees in the background.",
+        "is_ground_truth": false
+      }
+    ],
+    "calibrated_topk_captions": [
+      {
+        "rank": 1,
+        "record_idx": 1988,
+        "internal_image_id": "21000",
+        "caption": "In this image we can see two giraffes standing on the surface of the grass. In the background there is a sky.",
+        "is_ground_truth": true
+      },
+      {
+        "rank": 2,
+        "record_idx": 4054,
+        "internal_image_id": "61806",
+        "caption": "In this image they are 2 giraffe standing near to a trees. On the bottom of the image we can see a grass. On the top there is a sky.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 3,
+        "record_idx": 5590,
+        "internal_image_id": "54788",
+        "caption": "In the image we can see there 2 giraffes who are standing and there is a ground which is covered with grass and there are a lot of trees in the area and there is a clear sky.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 4,
+        "record_idx": 3588,
+        "internal_image_id": "72500",
+        "caption": "Here in this picture we can see a couple of giraffes and a deer represent in a grass field and we can see plants and trees present all over there.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 5,
+        "record_idx": 4055,
+        "internal_image_id": "61806",
+        "caption": "There are two giraffes. One is in midst of the trees. And other one is trying to sit on the grass of the ground. In the background, there is a blue sky.",
+        "is_ground_truth": false
+      }
+    ],
+    "baseline_top1_is_ground_truth": false,
+    "calibrated_top1_is_ground_truth": true,
+    "query_image_path": "/home/ubuntu/WorkAI/Datasets/LocalizedNarratives/images/coco-images/52155.jpg",
+    "query_image_exists": true,
+    "baseline_top1_caption": "In this image I can see three giraffes standing on the grass. And these are having the brown and black color spots. In the back ground I can see many trees and also the sky.",
+    "calibrated_top1_caption": "In this image we can see two giraffes standing on the surface of the grass. In the background there is a sky.",
+    "copied_query_image": "runs/locked_main_table/qualitative_rank_evidence/coco_pq_M4_Ks256_seed1_test/images/i2t_ex03_query.jpg"
+  },
+  {
+    "task": "coco",
+    "split": "test",
+    "baseline_type": "pq",
+    "M": 4,
+    "Ks": 256,
+    "bits": 32,
+    "seed": 1,
+    "query_idx": 181,
+    "record_idx": 3465,
+    "internal_image_id": "104631",
+    "representative_caption": "Here a man is swimming on the surfboard. He wears a blue color t-shirt, black color short and this is water.",
+    "baseline_rank_i2t": 23,
+    "calibrated_rank_i2t": 1,
+    "rank_improvement": 22,
+    "baseline_hit1": 0,
+    "baseline_hit5": 0,
+    "baseline_hit10": 0,
+    "calibrated_hit1": 1,
+    "calibrated_hit5": 1,
+    "calibrated_hit10": 1,
+    "example_id": 4,
+    "query_image": {
+      "internal_image_id": "104631",
+      "real_dataset_id": "mscoco_train2017",
+      "real_image_id": "514468",
+      "image_path": "/home/ubuntu/WorkAI/Datasets/LocalizedNarratives/images/coco-images/514468.jpg",
+      "image_exists": true,
+      "annotation_file": "coco_train_localized_narratives-00003-of-00004.json",
+      "annotation_offset": "460872262",
+      "resolution_status": "resolved"
+    },
+    "baseline_topk_captions": [
+      {
+        "rank": 1,
+        "record_idx": 3000,
+        "internal_image_id": "62000",
+        "caption": "This picture is taken at seashore, there is water which is in blue color, there is a person standing on the white color object.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 2,
+        "record_idx": 5952,
+        "internal_image_id": "1660",
+        "caption": "In this image I can see person standing on the surfboard. The surfboard is in red and white color. He is wearing black dress. We can see water.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 3,
+        "record_idx": 4574,
+        "internal_image_id": "4415",
+        "caption": "The person wearing red short is holding a object in his hand and surfing in water.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 4,
+        "record_idx": 3001,
+        "internal_image_id": "62000",
+        "caption": "The image shows that there is a person on the surfboard. Here we can see water waves.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 5,
+        "record_idx": 4134,
+        "internal_image_id": "11327",
+        "caption": "Here we can see a man surfing on water and this is sea.",
+        "is_ground_truth": false
+      }
+    ],
+    "calibrated_topk_captions": [
+      {
+        "rank": 1,
+        "record_idx": 3465,
+        "internal_image_id": "104631",
+        "caption": "Here a man is swimming on the surfboard. He wears a blue color t-shirt, black color short and this is water.",
+        "is_ground_truth": true
+      },
+      {
+        "rank": 2,
+        "record_idx": 3611,
+        "internal_image_id": "93748",
+        "caption": "In this picture there is a person surfing with board in the water towards the right. He is wearing a blue dress.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 3,
+        "record_idx": 3000,
+        "internal_image_id": "62000",
+        "caption": "This picture is taken at seashore, there is water which is in blue color, there is a person standing on the white color object.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 4,
+        "record_idx": 3469,
+        "internal_image_id": "60017",
+        "caption": "This is the picture of a person in red dress who is surf boating in the water.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 5,
+        "record_idx": 4599,
+        "internal_image_id": "102552",
+        "caption": "In this image I can see a person wearing yellow shirt, black pant and shoes is standing on the yellow colored surf board and surfing on the water. In the background I can see water.",
+        "is_ground_truth": false
+      }
+    ],
+    "baseline_top1_is_ground_truth": false,
+    "calibrated_top1_is_ground_truth": true,
+    "query_image_path": "/home/ubuntu/WorkAI/Datasets/LocalizedNarratives/images/coco-images/514468.jpg",
+    "query_image_exists": true,
+    "baseline_top1_caption": "This picture is taken at seashore, there is water which is in blue color, there is a person standing on the white color object.",
+    "calibrated_top1_caption": "Here a man is swimming on the surfboard. He wears a blue color t-shirt, black color short and this is water.",
+    "copied_query_image": "runs/locked_main_table/qualitative_rank_evidence/coco_pq_M4_Ks256_seed1_test/images/i2t_ex04_query.jpg"
+  },
+  {
+    "task": "coco",
+    "split": "test",
+    "baseline_type": "pq",
+    "M": 4,
+    "Ks": 256,
+    "bits": 32,
+    "seed": 1,
+    "query_idx": 3988,
+    "record_idx": 1619,
+    "internal_image_id": "75138",
+    "representative_caption": "In this image I can see a blue color wall and I can see a clock and mirror attached to the wall and I can see a door visible in the middle.",
+    "baseline_rank_i2t": 21,
+    "calibrated_rank_i2t": 1,
+    "rank_improvement": 20,
+    "baseline_hit1": 0,
+    "baseline_hit5": 0,
+    "baseline_hit10": 0,
+    "calibrated_hit1": 1,
+    "calibrated_hit5": 1,
+    "calibrated_hit10": 1,
+    "example_id": 5,
+    "query_image": {
+      "internal_image_id": "75138",
+      "real_dataset_id": "mscoco_train2017",
+      "real_image_id": "126958",
+      "image_path": "/home/ubuntu/WorkAI/Datasets/LocalizedNarratives/images/coco-images/126958.jpg",
+      "image_exists": true,
+      "annotation_file": "coco_train_localized_narratives-00001-of-00004.json",
+      "annotation_offset": "400349124",
+      "resolution_status": "resolved"
+    },
+    "baseline_topk_captions": [
+      {
+        "rank": 1,
+        "record_idx": 5417,
+        "internal_image_id": "48501",
+        "caption": "In the picture we can see a room, in the room we can see a cupboard with a mirror, and just beside it we can see a curtain which it is a polythene, and to the ceiling we can see a yellow color wall.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 2,
+        "record_idx": 1797,
+        "internal_image_id": "62323",
+        "caption": "In this image I see a mirror, lights on the wall, a wash basin, cloth, tap and the toilet over here and I see the floor.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 3,
+        "record_idx": 507,
+        "internal_image_id": "86553",
+        "caption": "In this image I can see a sink which is white in color, a tap, a bottle and a flush tank which is white in color and on the flush tank I can see few objects. I can see the wall which is orange in color, a box and a mirror and in the mirror I can see the reflection of a dustbin which is silver in color.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 4,
+        "record_idx": 3657,
+        "internal_image_id": "50803",
+        "caption": "The picture is taken in a washroom. In the center of the picture there is a closet, sink, tap, towel and other objects. In the center of the picture there is a mirror, in the mirror, we can see a curtain, window, flower vase. On the right there is a hanger and towel. The wall is covered with tiles.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 5,
+        "record_idx": 1385,
+        "internal_image_id": "64301",
+        "caption": "This image is consists of sanitary equipments at the left and right side of the image, there is a mirror at the center of the image, there is a container at the left side of the sink in which brushes, and paste, are there, there is a towel at the left side of the image.",
+        "is_ground_truth": false
+      }
+    ],
+    "calibrated_topk_captions": [
+      {
+        "rank": 1,
+        "record_idx": 1619,
+        "internal_image_id": "75138",
+        "caption": "In this image I can see a blue color wall and I can see a clock and mirror attached to the wall and I can see a door visible in the middle.",
+        "is_ground_truth": true
+      },
+      {
+        "rank": 2,
+        "record_idx": 3495,
+        "internal_image_id": "62585",
+        "caption": "this image a person is standing in front of a wall. On the wall there are clocks, painting and statues are there. There is a boundary in front of the wall.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 3,
+        "record_idx": 5417,
+        "internal_image_id": "48501",
+        "caption": "In the picture we can see a room, in the room we can see a cupboard with a mirror, and just beside it we can see a curtain which it is a polythene, and to the ceiling we can see a yellow color wall.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 4,
+        "record_idx": 3159,
+        "internal_image_id": "37038",
+        "caption": "This image is clicked in a room. In the front bottom, there is a fireplace, on which frames, clock and teddy are kept. In the background, there is wall in blue color, on which many frames are fixed. At the bottom, there is a floor covered with blue color floor mat. To the left, there is a cupboard on which a plant is kept. Beside the plant, there is a rack in which books are kept. To the right, there is TV.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 5,
+        "record_idx": 5711,
+        "internal_image_id": "1130",
+        "caption": "This is an image of the bathroom where we can see there is a wooden cupboard with so many towels on it, photos hanging on wall and potty.",
+        "is_ground_truth": false
+      }
+    ],
+    "baseline_top1_is_ground_truth": false,
+    "calibrated_top1_is_ground_truth": true,
+    "query_image_path": "/home/ubuntu/WorkAI/Datasets/LocalizedNarratives/images/coco-images/126958.jpg",
+    "query_image_exists": true,
+    "baseline_top1_caption": "In the picture we can see a room, in the room we can see a cupboard with a mirror, and just beside it we can see a curtain which it is a polythene, and to the ceiling we can see a yellow color wall.",
+    "calibrated_top1_caption": "In this image I can see a blue color wall and I can see a clock and mirror attached to the wall and I can see a door visible in the middle.",
+    "copied_query_image": "runs/locked_main_table/qualitative_rank_evidence/coco_pq_M4_Ks256_seed1_test/images/i2t_ex05_query.jpg"
+  },
+  {
+    "task": "coco",
+    "split": "test",
+    "baseline_type": "pq",
+    "M": 4,
+    "Ks": 256,
+    "bits": 32,
+    "seed": 1,
+    "query_idx": 3600,
+    "record_idx": 2565,
+    "internal_image_id": "66396",
+    "representative_caption": "This image consists of miniature and some dolls. In the middle there is a small laptop, on which a doll is kept. All these are kept on a floor. The laptop is black in color. The dolls are in blue and black color.",
+    "baseline_rank_i2t": 17,
+    "calibrated_rank_i2t": 1,
+    "rank_improvement": 16,
+    "baseline_hit1": 0,
+    "baseline_hit5": 0,
+    "baseline_hit10": 0,
+    "calibrated_hit1": 1,
+    "calibrated_hit5": 1,
+    "calibrated_hit10": 1,
+    "example_id": 6,
+    "query_image": {
+      "internal_image_id": "66396",
+      "real_dataset_id": "mscoco_val2017",
+      "real_image_id": "541664",
+      "image_path": "/home/ubuntu/WorkAI/Datasets/LocalizedNarratives/images/coco-images/541664.jpg",
+      "image_exists": true,
+      "annotation_file": "coco_val_localized_narratives.json",
+      "annotation_offset": "327693113",
+      "resolution_status": "resolved"
+    },
+    "baseline_topk_captions": [
+      {
+        "rank": 1,
+        "record_idx": 1618,
+        "internal_image_id": "107331",
+        "caption": "This is the picture of a table on which there are the parts of the remote, a rubber thing which has some buttons on it and a battery.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 2,
+        "record_idx": 4322,
+        "internal_image_id": "7644",
+        "caption": "The picture consists of mobile, a book, keys, wallet, all the objects are placed over a table. At the top there is a desk, on the desk their books.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 3,
+        "record_idx": 5839,
+        "internal_image_id": "114330",
+        "caption": "In this image there are gloves, lipstick, hairbrush, wallet, pen, hair clip, lip balm, cell phone and ear pod on the table.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 4,
+        "record_idx": 4718,
+        "internal_image_id": "36539",
+        "caption": "In this image there is a table, on that table there is a cup, in that cup there is liquid, behind the cup there is a keyboard, mouse, mousepad and few objects.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 5,
+        "record_idx": 5543,
+        "internal_image_id": "96868",
+        "caption": "In this image, there is a table on that table there is a black color keyboard, there is a black color mouse kept on the table, in the left side there is orange color machine, in the top there are some objects.",
+        "is_ground_truth": false
+      }
+    ],
+    "calibrated_topk_captions": [
+      {
+        "rank": 1,
+        "record_idx": 2565,
+        "internal_image_id": "66396",
+        "caption": "This image consists of miniature and some dolls. In the middle there is a small laptop, on which a doll is kept. All these are kept on a floor. The laptop is black in color. The dolls are in blue and black color.",
+        "is_ground_truth": true
+      },
+      {
+        "rank": 2,
+        "record_idx": 1618,
+        "internal_image_id": "107331",
+        "caption": "This is the picture of a table on which there are the parts of the remote, a rubber thing which has some buttons on it and a battery.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 3,
+        "record_idx": 5098,
+        "internal_image_id": "63483",
+        "caption": "In this image there is a Nokia cell phone on the blue color net cloth.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 4,
+        "record_idx": 5839,
+        "internal_image_id": "114330",
+        "caption": "In this image there are gloves, lipstick, hairbrush, wallet, pen, hair clip, lip balm, cell phone and ear pod on the table.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 5,
+        "record_idx": 5220,
+        "internal_image_id": "77836",
+        "caption": "There is a black keyboard with keys on it.",
+        "is_ground_truth": false
+      }
+    ],
+    "baseline_top1_is_ground_truth": false,
+    "calibrated_top1_is_ground_truth": true,
+    "query_image_path": "/home/ubuntu/WorkAI/Datasets/LocalizedNarratives/images/coco-images/541664.jpg",
+    "query_image_exists": true,
+    "baseline_top1_caption": "This is the picture of a table on which there are the parts of the remote, a rubber thing which has some buttons on it and a battery.",
+    "calibrated_top1_caption": "This image consists of miniature and some dolls. In the middle there is a small laptop, on which a doll is kept. All these are kept on a floor. The laptop is black in color. The dolls are in blue and black color.",
+    "copied_query_image": "runs/locked_main_table/qualitative_rank_evidence/coco_pq_M4_Ks256_seed1_test/images/i2t_ex06_query.jpg"
+  },
+  {
+    "task": "coco",
+    "split": "test",
+    "baseline_type": "pq",
+    "M": 4,
+    "Ks": 256,
+    "bits": 32,
+    "seed": 1,
+    "query_idx": 2100,
+    "record_idx": 1676,
+    "internal_image_id": "39593",
+    "representative_caption": "In the foreground an airplane is flying in the air is visible. In the background sky visible of blue in color. This image is taken during a day.",
+    "baseline_rank_i2t": 16,
+    "calibrated_rank_i2t": 1,
+    "rank_improvement": 15,
+    "baseline_hit1": 0,
+    "baseline_hit5": 0,
+    "baseline_hit10": 0,
+    "calibrated_hit1": 1,
+    "calibrated_hit5": 1,
+    "calibrated_hit10": 1,
+    "example_id": 7,
+    "query_image": {
+      "internal_image_id": "39593",
+      "real_dataset_id": "mscoco_train2017",
+      "real_image_id": "97754",
+      "image_path": "/home/ubuntu/WorkAI/Datasets/LocalizedNarratives/images/coco-images/97754.jpg",
+      "image_exists": true,
+      "annotation_file": "coco_train_localized_narratives-00000-of-00004.json",
+      "annotation_offset": "334314055",
+      "resolution_status": "resolved"
+    },
+    "baseline_topk_captions": [
+      {
+        "rank": 1,
+        "record_idx": 5272,
+        "internal_image_id": "22608",
+        "caption": "An aeroplane is flying in the sky towards the left, which is white and red in color.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 2,
+        "record_idx": 192,
+        "internal_image_id": "46991",
+        "caption": "We can see airplane in the air and we can see sky in blue color.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 3,
+        "record_idx": 2907,
+        "internal_image_id": "47954",
+        "caption": "In the image we can see there is an aeroplane which is in the air and there is a clear sky.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 4,
+        "record_idx": 1136,
+        "internal_image_id": "102168",
+        "caption": "This picture is clicked outside the city. In the center there is an airplane flying in the sky. In the background we can see the sky.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 5,
+        "record_idx": 5433,
+        "internal_image_id": "34096",
+        "caption": "In the image we can see there is an aeroplane flying in the sky and there is a clear sky.",
+        "is_ground_truth": false
+      }
+    ],
+    "calibrated_topk_captions": [
+      {
+        "rank": 1,
+        "record_idx": 1676,
+        "internal_image_id": "39593",
+        "caption": "In the foreground an airplane is flying in the air is visible. In the background sky visible of blue in color. This image is taken during a day.",
+        "is_ground_truth": true
+      },
+      {
+        "rank": 2,
+        "record_idx": 1130,
+        "internal_image_id": "64664",
+        "caption": "In this Image I see an aeroplane which is in the sky and I see the aeroplane is of white and blue in color and I see few words and a logo on it and I see the wheels over here.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 3,
+        "record_idx": 4199,
+        "internal_image_id": "62275",
+        "caption": "There is a plane which is white in color and some written on it is flying in the air.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 4,
+        "record_idx": 4824,
+        "internal_image_id": "6772",
+        "caption": "In this image we can see that is a moon and aeroplane flying in the sky.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 5,
+        "record_idx": 2148,
+        "internal_image_id": "58707",
+        "caption": "in this image there is a air plane flying on the air and the background is bluish.",
+        "is_ground_truth": false
+      }
+    ],
+    "baseline_top1_is_ground_truth": false,
+    "calibrated_top1_is_ground_truth": true,
+    "query_image_path": "/home/ubuntu/WorkAI/Datasets/LocalizedNarratives/images/coco-images/97754.jpg",
+    "query_image_exists": true,
+    "baseline_top1_caption": "An aeroplane is flying in the sky towards the left, which is white and red in color.",
+    "calibrated_top1_caption": "In the foreground an airplane is flying in the air is visible. In the background sky visible of blue in color. This image is taken during a day.",
+    "copied_query_image": "runs/locked_main_table/qualitative_rank_evidence/coco_pq_M4_Ks256_seed1_test/images/i2t_ex07_query.jpg"
+  },
+  {
+    "task": "coco",
+    "split": "test",
+    "baseline_type": "pq",
+    "M": 4,
+    "Ks": 256,
+    "bits": 32,
+    "seed": 1,
+    "query_idx": 4664,
+    "record_idx": 2379,
+    "internal_image_id": "91207",
+    "representative_caption": "In this picture there is a person wearing a red color T shirt standing on the skating board. There is a floor here. In the background there are some trees and a sky here.",
+    "baseline_rank_i2t": 16,
+    "calibrated_rank_i2t": 1,
+    "rank_improvement": 15,
+    "baseline_hit1": 0,
+    "baseline_hit5": 0,
+    "baseline_hit10": 0,
+    "calibrated_hit1": 1,
+    "calibrated_hit5": 1,
+    "calibrated_hit10": 1,
+    "example_id": 8,
+    "query_image": {
+      "internal_image_id": "91207",
+      "real_dataset_id": "mscoco_train2017",
+      "real_image_id": "307873",
+      "image_path": "/home/ubuntu/WorkAI/Datasets/LocalizedNarratives/images/coco-images/307873.jpg",
+      "image_exists": true,
+      "annotation_file": "coco_train_localized_narratives-00001-of-00004.json",
+      "annotation_offset": "1166265903",
+      "resolution_status": "resolved"
+    },
+    "baseline_topk_captions": [
+      {
+        "rank": 1,
+        "record_idx": 895,
+        "internal_image_id": "61926",
+        "caption": "In this picture there is a man standing on a skateboard. Few trees are seen to the right side. Sky is blue in color.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 2,
+        "record_idx": 2677,
+        "internal_image_id": "78812",
+        "caption": "This picture describe about a boy wearing t- shirt and jeans is doing skating board on the concrete ground. Behind you can see black color fencing grill and some trees and clear sky.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 3,
+        "record_idx": 893,
+        "internal_image_id": "61926",
+        "caption": "in this picture we can see a man wore shoes standing on skating board and below him we have a path to skate and in the background we can see trees, sky, fence.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 4,
+        "record_idx": 4114,
+        "internal_image_id": "62825",
+        "caption": "This image consists of a person skating on the skating board. He is in the air, wearing gray helmet. At the bottom, there is a floor. In the background, there are trees, clouds in the sky and fencing.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 5,
+        "record_idx": 574,
+        "internal_image_id": "88535",
+        "caption": "This boy is standing on a skateboard.",
+        "is_ground_truth": false
+      }
+    ],
+    "calibrated_topk_captions": [
+      {
+        "rank": 1,
+        "record_idx": 2379,
+        "internal_image_id": "91207",
+        "caption": "In this picture there is a person wearing a red color T shirt standing on the skating board. There is a floor here. In the background there are some trees and a sky here.",
+        "is_ground_truth": true
+      },
+      {
+        "rank": 2,
+        "record_idx": 895,
+        "internal_image_id": "61926",
+        "caption": "In this picture there is a man standing on a skateboard. Few trees are seen to the right side. Sky is blue in color.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 3,
+        "record_idx": 4114,
+        "internal_image_id": "62825",
+        "caption": "This image consists of a person skating on the skating board. He is in the air, wearing gray helmet. At the bottom, there is a floor. In the background, there are trees, clouds in the sky and fencing.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 4,
+        "record_idx": 894,
+        "internal_image_id": "61926",
+        "caption": "In this picture there is a man who is standing on the skateboard. On the right there is a trees under that we can see a fencing. On the top left corner there is a blue color Sky.",
+        "is_ground_truth": false
+      },
+      {
+        "rank": 5,
+        "record_idx": 580,
+        "internal_image_id": "76492",
+        "caption": "In the picture we can see a man skating on a skate board on the road, in the background we can see a grass, plants, trees, poles with wires and sky with clouds.",
+        "is_ground_truth": false
+      }
+    ],
+    "baseline_top1_is_ground_truth": false,
+    "calibrated_top1_is_ground_truth": true,
+    "query_image_path": "/home/ubuntu/WorkAI/Datasets/LocalizedNarratives/images/coco-images/307873.jpg",
+    "query_image_exists": true,
+    "baseline_top1_caption": "In this picture there is a man standing on a skateboard. Few trees are seen to the right side. Sky is blue in color.",
+    "calibrated_top1_caption": "In this picture there is a person wearing a red color T shirt standing on the skating board. There is a floor here. In the background there are some trees and a sky here.",
+    "copied_query_image": "runs/locked_main_table/qualitative_rank_evidence/coco_pq_M4_Ks256_seed1_test/images/i2t_ex08_query.jpg"
+  }
+]

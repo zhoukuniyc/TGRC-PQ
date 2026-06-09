@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.DS_Store
+
+# Local environments
+.venv/
+venv/
+env/
+
+# Heavy data and generated binaries belong in the separate artifacts bundle.
+data/
+runs/
+faiss_models/
+*.npy
+*.npz
+*.pt
+*.pth
+*.index
+
+# Keep paper-facing summaries that are intentionally shipped with the repo.
+!results/
+!results/**
+!faiss_models_metadata/
+!faiss_models_metadata/**

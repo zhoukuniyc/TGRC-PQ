@@ -1,0 +1,7 @@
+table,order,row_id,display_name,task,baseline_type,M,Ks,bits,rec_weight,cross_rec_weight,qcl_weight,cl_weight,teacher_rank_weight,teacher_topk,status,n,seeds_expected,seeds_found,baseline_avg_total,calibrated_avg_mean,calibrated_avg_std,delta_mean,delta_std,best_val_avg_mean,r1_t2i_mean,r1_t2i_std,r1_i2t_mean,r1_i2t_std,best_epoch_mean,missing_paths
+component_ablation,1,faiss_only,PQ(Faiss) only,coco,pq,4,256,32,0.0,0.0,0.0,0.0,0.0,0,complete,1,-,-,48.5306,48.5306,0.0000,0.0000,0.0000,,24.1668,,23.7000,,,
+component_ablation,2,rec_only,+ reconstruction,coco,pq,4,256,32,1.0,0.0,0.0,0.0,0.0,0,complete,3,1 2 3,1 2 3,48.5306,52.0855,0.0470,3.5549,0.0470,51.6337,27.9046,0.2618,25.0200,0.1200,74.00,
+component_ablation,3,rec_cross,+ cross reconstruction,coco,pq,4,256,32,1.0,1.0,0.0,0.0,0.0,0,complete,3,1 2 3,1 2 3,48.5306,53.2818,0.0419,4.7513,0.0419,53.1099,28.7473,0.1806,26.7933,0.2686,64.00,
+component_ablation,4,rec_cross_qcl,+ query contrastive,coco,pq,4,256,32,1.0,1.0,0.1,0.0,0.0,0,complete,3,1 2 3,1 2 3,48.5306,53.7554,0.2831,5.2249,0.2831,53.6256,27.8827,0.1755,28.1200,0.0721,24.67,
+component_ablation,5,rec_cross_qcl_cl,+ gallery contrastive,coco,pq,4,256,32,1.0,1.0,0.1,0.01,0.0,0,complete,3,1 2 3,1 2 3,48.5306,53.5053,0.0659,4.9747,0.0659,53.3175,27.6966,0.1991,28.0067,0.1405,8.33,
+component_ablation,6,full,Full TGRC-PQ,coco,pq,4,256,32,1.0,1.0,0.1,0.01,0.1,16,complete,3,1 2 3,1 2 3,48.5306,55.0891,0.0334,6.5586,0.0334,55.0765,29.0374,0.0776,29.2867,0.1514,69.00,

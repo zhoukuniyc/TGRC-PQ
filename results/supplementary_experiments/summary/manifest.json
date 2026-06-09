@@ -1,0 +1,15 @@
+{
+  "output_dir": "runs/supplementary_experiments/summary",
+  "task": "coco",
+  "baseline_type": "pq",
+  "M": 4,
+  "Ks": 256,
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "component_rows": 6,
+  "sensitivity_rows": 13,
+  "missing_rows": 0
+}

@@ -1,0 +1,15 @@
+{
+  "output_dir": "runs/locked_main_table/summary",
+  "rows": 27,
+  "missing_files": [],
+  "baseline_types": [
+    "pq",
+    "opq",
+    "rq"
+  ],
+  "seeds": [
+    1,
+    2,
+    3
+  ]
+}

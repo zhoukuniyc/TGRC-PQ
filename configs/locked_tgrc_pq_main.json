@@ -1,0 +1,33 @@
+{
+  "description": "TGRC-PQ main-table recipe.",
+  "data_root": "data/lightcmr_bench",
+  "faiss_model_dir": "faiss_models",
+  "feature_cache_dir": "runs/faiss_feature_cache",
+  "calibrated_output_root": "runs/locked_main_table/calibrated",
+  "summary_output_dir": "runs/locked_main_table/summary",
+  "tasks": ["f30k", "coco", "open"],
+  "baseline_types": ["pq", "opq", "rq"],
+  "M": [2, 4, 8],
+  "Ks": [256],
+  "seeds": [1, 2, 3],
+  "hidden_dim": 512,
+  "retrieval_dim": 64,
+  "lift_hidden_dim": 256,
+  "optimizer": "AdamW",
+  "learning_rate": 0.0002,
+  "batch_size": 1024,
+  "epochs": 80,
+  "patience": 10,
+  "loss_weights": {
+    "rec_weight": 1.0,
+    "cross_rec_weight": 1.0,
+    "qcl_weight": 0.10,
+    "cl_weight": 0.01,
+    "teacher_rank_weight": 0.10,
+    "global_teacher_rank_weight": 0.0
+  },
+  "teacher_topk": 16,
+  "global_teacher_topk": 0,
+  "teacher_temperature": 0.04,
+  "selection_metric": "validation avg_total"
+}

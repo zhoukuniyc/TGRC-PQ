@@ -1,0 +1,20 @@
+{
+  "description": "Support-table settings for component ablation and hyperparameter sensitivity.",
+  "task": "coco",
+  "baseline_type": "pq",
+  "M": 4,
+  "Ks": 256,
+  "seeds": [1, 2, 3],
+  "component_ablation": [
+    {"variant": "rec_only", "rec_weight": 1.0, "cross_rec_weight": 0.0, "qcl_weight": 0.0, "cl_weight": 0.0, "teacher_rank_weight": 0.0, "teacher_topk": 0},
+    {"variant": "rec_cross", "rec_weight": 1.0, "cross_rec_weight": 1.0, "qcl_weight": 0.0, "cl_weight": 0.0, "teacher_rank_weight": 0.0, "teacher_topk": 0},
+    {"variant": "rec_cross_qcl", "rec_weight": 1.0, "cross_rec_weight": 1.0, "qcl_weight": 0.10, "cl_weight": 0.0, "teacher_rank_weight": 0.0, "teacher_topk": 0},
+    {"variant": "rec_cross_qcl_cl", "rec_weight": 1.0, "cross_rec_weight": 1.0, "qcl_weight": 0.10, "cl_weight": 0.01, "teacher_rank_weight": 0.0, "teacher_topk": 0},
+    {"variant": "full", "rec_weight": 1.0, "cross_rec_weight": 1.0, "qcl_weight": 0.10, "cl_weight": 0.01, "teacher_rank_weight": 0.10, "teacher_topk": 16}
+  ],
+  "hyperparameter_sensitivity": {
+    "qcl_weight": [0.01, 0.02, 0.05, 0.10, 0.20],
+    "teacher_rank_weight": [0.05, 0.10, 0.20, 0.30, 0.40],
+    "teacher_topk": [8, 16, 32]
+  }
+}
